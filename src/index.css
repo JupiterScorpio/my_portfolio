@@ -1,0 +1,39 @@
+@import "tailwindcss";
+theme {
+  --color-darBg: #0B1120;
+  --color-neonBlue: #3B82F6;
+}
+/* Apply the background and text color to the whole body */
+html {
+  scroll-behavior: smooth;
+  /* This pushes the scroll position down by 80px so the navbar doesn't cover the section title */
+  scroll-padding-top: 80px; 
+}
+body, #root {
+  background-color: #0B1120 !important; 
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  min-height: 100vh;
+  background-color: #0B1120; /* Dark navy background */
+  color: white;
+  overflow-x: hidden;
+}
+.video-preview {
+  width: 100%;          /* Takes up full width of its parent */
+  max-width: 800px;     /* Increase this number to make it bigger */
+  height: auto;         /* Maintains aspect ratio */
+}
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #334155; /* slate-700 */
+  border-radius: 10px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background-color: #475569; /* slate-600 */
+}
