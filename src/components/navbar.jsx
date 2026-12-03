@@ -44,7 +44,7 @@ export default function Navbar(){
             <div>
                 <a 
                 href="/resume.pdf"        /* <-- Point this to your file in the public folder */
-          download="Victor_Rodriguez_Resume.pdf" /* <-- The name of the file when they download it */
+          download="Ariel_Resume.pdf" /* <-- The name of the file when they download it */
           className="flex items-center gap-2 px-5 py-2.5 rounded-full border border-blue-500 text-white text-sm font-medium hover:bg-blue-500/10 hover:shadow-[0_0_15px_rgba(59,130,246,0.5)] transition-all duration-300 cursor-pointer"
                 >
                 <FiDownload className="text-lg" />
