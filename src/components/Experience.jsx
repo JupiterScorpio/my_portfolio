@@ -3,31 +3,31 @@ import React from 'react';
 export default function Experience() {
   const experiences = [
     {
-      role: "Senior Full-Stack Software Engineer",
-      company: "Anchorstacktech",
+      role: "Senior AI Software Developer",
+      company: "miro",
       logo: "/logos/Anchorstacktech logo.png", // Add your logo path here
-      date: "1/2024 - 6/2026",
-      description: "Architected scalable applications with Python, React, and AWS Lambda, cutting average API response time from 1.8s to 650ms and improving platform stability. Modernized legacy services using Django, PostgreSQL, and AWS RDS, reducing production errors from 14% to 4% while supporting higher transaction volumes. ",
+      date: "9/2025 - 8/2026",
+      description: "Architected and developed 3 Python backend services and 5 AI-powered applications across four industries: retail, financial services, manufacturing, and IT, delivering scalable enterprise solutions powered by Generative AI and intelligent automation.",
     },
     {
-      role: "Software Engineer",
-      company: "Exomindset",
+      role: ".NET Software Engineer ",
+      company: "ADS Softek",
       logo: "/logos/exomindest.png", // Add your logo path here
-      date: "2/2022 - 12/2023",
+      date: "3/2023 - 8/2025",
       description: "Built web applications with JavaScript, TypeScript, and React, reducing frontend defects from 18% to 6%. Automated deployments with Docker, GitHub Actions, and AWS ECS, cutting deployment time from 45 to 12 minutes.",
     },
     {
-      role: "Software Engineer",
+      role: "Software Developer",
       company: "NIC",
       logo: "/logos/nic.png", // Add your logo path here
-      date: "8/2021 - 1/2022",
+      date: "3/2022 - 2/2023",
       description: "Delivered full-stack platforms with Python, JavaScript, and React, reducing average feature delivery time from 15 to 9 days through reusable architecture. Improved backend performance using Python, Django REST Framework, and PostgreSQL, reducing complex query latency from 2.4s to 800ms. ",
     },
     {
-      role: "Web Developer, Internship",
+      role: "Software Engineer",
       company: "OBT IT Services",
       logo: "/logos/obt.png", // Add your logo path here
-      date: "7/2018 - 10/2020",
+      date: "3/2021 - 4/2022",
       description: "Assisted in developing web features with JavaScript, React, and Jest, helping reduce reported frontend defects from 15% to 8% across assigned modules. Tested application components using Jest, React Testing Library, and JavaScript, increasing test coverage from 55% to 78% for maintained frontend features.",
     }
   ];
